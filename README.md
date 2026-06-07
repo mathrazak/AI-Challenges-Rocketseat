@@ -143,4 +143,4 @@ Comparison criteria:
 
 ---
 
-Made with ♥ by mathrazak 👋
+Made with ♥ by [mathrazak](https://github.com/mathrazak) 👋
